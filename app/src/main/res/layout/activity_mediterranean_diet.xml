@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg2"
+    tools:context=".MediterraneanDiet">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/Heading"
+            android:layout_width="313dp"
+            android:layout_height="66dp"
+            android:fontFamily="@font/baloo"
+            android:paddingBottom="8dp"
+            android:text="Mediterranean"
+            android:textColor="#1C67B1"
+            android:textSize="45sp"
+            app:layout_constraintBottom_toTopOf="@+id/imageView2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_percent="0.9" />
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:paddingBottom="16dp"
+            android:src="@drawable/mdimg"
+            app:layout_constraintBottom_toTopOf="@+id/heading2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/Heading"
+            app:layout_constraintWidth_percent="0.8" />
+
+        <TextView
+            android:id="@+id/heading2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/baloo"
+            android:text="About the Mediterranean Diet"
+            android:textColor="#1C67B1"
+            android:textSize="20sp"
+            android:paddingBottom="8dp"
+            app:layout_constraintBottom_toTopOf="@+id/TextArea"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView2" />
+
+        <TextView
+            android:id="@+id/TextArea"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/baloo"
+            android:lineSpacingExtra="3dp"
+            android:padding="16dp"
+            android:text="The Mediterranean diet is based on the diets of people from Crete, Greece, and Southern Italy. It has become popular due to its benefits in reducing heart disease, chronic illness, and obesity."
+            android:textColor="#1C67B1"
+            android:textSize="15sp"
+            app:layout_constraintBottom_toTopOf="@+id/heading3"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/heading2" />
+
+        <TextView
+            android:id="@+id/heading3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/baloo"
+            android:text="The Ideal Mediterranean Diet"
+            android:textColor="#1C67B1"
+            android:textSize="20sp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            app:layout_constraintBottom_toTopOf="@+id/TextArea2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/TextArea" />
+
+        <TextView
+            android:id="@+id/TextArea2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/baloo"
+            android:lineSpacingExtra="3dp"
+            android:padding="16dp"
+            android:text="Breakfast: Oatmeal with Walnuts\nSnack: Fruit\nLunch: Green Salad with olives, chickpeas, cucumbers\nSnack: Nuts\nDinner: Cod with Vegetables and Couscous"
+            android:textColor="#1C67B1"
+            android:textSize="17sp"
+            app:layout_constraintBottom_toTopOf="@+id/heading4"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/heading3" />
+
+        <!-- Diet Plan Checklist Section -->
+        <TextView
+            android:id="@+id/heading4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/baloo"
+            android:text="Diet Plan Checklist"
+            android:textColor="#1C67B1"
+            android:textSize="20sp"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/TextArea2"
+            android:paddingLeft="15dp" />
+
+        <LinearLayout
+            android:id="@+id/checklistContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/heading4">
+
+            <TextView
+                android:id="@+id/progressLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Completion Progress:"
+                android:textColor="#1C67B1"
+                android:textSize="18sp"
+                android:paddingBottom="8dp"
+                android:paddingLeft="15dp"/>
+
+            <ProgressBar
+                android:id="@+id/progressBar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:progress="0"
+                android:max="3"
+                android:progressTint="#1C67B1"
+                android:paddingBottom="8dp"
+                android:paddingLeft="15dp"
+                android:paddingRight="15dp"/>
+
+            <CheckBox
+                android:id="@+id/Fats_Checkbox"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Consume healthy fats (olive oil, nuts, seeds)"
+                android:textColor="#1C67B1"
+                android:paddingBottom="5dp"/>
+
+            <CheckBox
+                android:id="@+id/Vegies_Checkbox"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eat plenty of vegetables and fruits"
+                android:textColor="#1C67B1"
+                android:paddingBottom="5dp"/>
+
+            <CheckBox
+                android:id="@+id/Seafood_Checkbox"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Include seafood and lean proteins"
+                android:textColor="#1C67B1"
+                android:paddingBottom="10dp"/>
+
+
+            <Button
+                android:id="@+id/resetButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Reset Checklist"
+                android:backgroundTint="#00CFFF"
+                android:textColor="#FFFFFF"
+                android:padding="12dp"
+                android:textStyle="bold"
+                android:elevation="6dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

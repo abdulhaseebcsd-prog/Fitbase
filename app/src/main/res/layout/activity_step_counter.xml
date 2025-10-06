@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg2"
+    android:fillViewport="true"
+    tools:context=".StepCounter">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:fontFamily="@font/baloo"
+            android:gravity="center"
+            android:text="Step Counter"
+            android:textColor="#1C67B1"
+            android:textSize="55sp" />
+
+        <TextView
+            android:id="@+id/Targeted_Step_textView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daily Steps target : 5000"
+            android:textColor="#1C67B1"
+            android:textSize="30sp"
+            android:gravity="center"
+            android:fontFamily="@font/baloo"
+            android:layout_marginBottom="16dp" />
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/circular"
+            android:padding="10dp"
+            android:progressDrawable="@drawable/custom_progress" />
+
+        <LinearLayout
+            android:id="@+id/stepsLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/stpimg"
+                android:contentDescription="Steps Icon" />
+
+            <TextView
+                android:id="@+id/textView_steps"
+                android:layout_width="262dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/baloo"
+                android:padding="20dp"
+                android:text="Steps: 0"
+                android:textColor="#1C67B1"
+                android:textSize="30sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/distanceLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/dstimg"
+                android:contentDescription="Distance Icon" />
+
+            <TextView
+                android:id="@+id/textView_distance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Distance: 0 km"
+                android:textColor="#1C67B1"
+                android:fontFamily="@font/baloo"
+                android:textSize="30sp"
+                android:padding="20dp" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/timeLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/timeimg"
+                android:contentDescription="Time Icon" />
+
+            <TextView
+                android:id="@+id/textView_time"
+                android:layout_width="268dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/baloo"
+                android:padding="20dp"
+                android:text="00:00"
+                android:textColor="#1C67B1"
+                android:textSize="30sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/goalLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/goalimg"
+            android:contentDescription="Goal Icon" />
+
+            <EditText
+                android:id="@+id/editText_goal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Enter Goal"
+                android:inputType="number"
+                android:textColor="#1C67B1"
+                android:textColorHint="#1C67B1"
+                android:fontFamily="@font/baloo"
+                android:textSize="25sp"
+                android:padding="16dp" />
+        </LinearLayout>
+        <Button
+            android:id="@+id/button_setGoal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Set Goal"
+            android:layout_marginTop="10dp"
+            android:textSize="25sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#00CFFF"
+            android:textStyle="bold"
+            android:elevation="6dp"
+            android:fontFamily="@font/baloo" />
+
+        <Button
+            android:id="@+id/Pause"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pause"
+            android:layout_marginTop="10dp"
+            android:textSize="25sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#00CFFF"
+            android:textStyle="bold"
+            android:elevation="6dp"
+            android:fontFamily="@font/baloo" />
+
+        <Button
+            android:id="@+id/button_Reset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reset"
+            android:layout_marginTop="10dp"
+            android:textSize="25sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#00CFFF"
+            android:textStyle="bold"
+            android:elevation="6dp"
+            android:fontFamily="@font/baloo" />
+
+        </LinearLayout>
+</ScrollView>

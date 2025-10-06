@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg2"
+    tools:context=".KetoDiet">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/Heading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/baloo"
+            android:text="Keto Diet"
+            android:textColor="#1C67B1"
+            android:textSize="45sp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:layout_constraintTop_toBottomOf="@+id/Heading"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:src="@drawable/keimg" />
+
+        <TextView
+            android:id="@+id/heading2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="13dp"
+            android:fontFamily="@font/baloo"
+            android:text="What to Eat on a Keto Diet?"
+            android:textColor="#1C67B1"
+            android:textSize="20sp"
+            app:layout_constraintTop_toBottomOf="@+id/imageView2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/TextArea"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/baloo"
+            android:lineSpacingExtra="3dp"
+            android:padding="15dp"
+            android:text="Meats and animal products: beef, poultry, lamb, eggs\nSeafood: salmon, mackerel, shrimp\nFats and oils: olive oil, avocado oil, butter\nLow-carb vegetables: spinach, broccoli, cauliflower\nDairy: cheese, full-fat yogurt\nNuts and seeds: almonds, walnuts, chia seeds\nLow-sugar fruits: berries in moderation"
+            android:textColor="#1C67B1"
+            android:textSize="15sp"
+            app:layout_constraintTop_toBottomOf="@+id/heading2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/heading3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="13dp"
+            android:fontFamily="@font/baloo"
+            android:text="How Does It Work?"
+            android:textColor="#1C67B1"
+            android:textSize="20sp"
+            app:layout_constraintTop_toBottomOf="@+id/TextArea"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/TextArea2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="13dp"
+            android:fontFamily="@font/baloo"
+            android:lineSpacingExtra="3dp"
+            android:padding="15dp"
+            android:text="By strictly limiting carbohydrate intake to about 50 grams per day (approximately 5% of total calories) and increasing fat consumption, the body adapts to using fats as its primary energy source instead of glucose. This metabolic shift prompts the liver to produce ketone bodies from fats, which serve as an alternative fuel source for both the body and the brain—a process known as ketosis."
+            android:textColor="#1C67B1"
+            android:textSize="17sp"
+            app:layout_constraintTop_toBottomOf="@+id/heading3"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <LinearLayout
+            android:id="@+id/checklistContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            app:layout_constraintTop_toBottomOf="@id/TextArea2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <TextView
+                android:id="@+id/progressLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Completion Progress:"
+                android:textColor="#1C67B1"
+                android:textSize="18sp"
+                android:paddingBottom="8dp"
+                android:paddingLeft="15dp"/>
+
+            <ProgressBar
+                android:id="@+id/progressBar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:progress="0"
+                android:max="6"
+                android:progressTint="#1C67B1"
+                android:paddingBottom="8dp"
+                android:paddingLeft="15dp"
+                android:paddingRight="15dp"/>
+
+            <CheckBox
+                android:id="@+id/checkHealthyFats"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Consume healthy fats (olive oil, avocado, butter)"
+                android:textColor="#1C67B1"
+                android:paddingBottom="5dp"/>
+
+            <CheckBox
+                android:id="@+id/checkVegetables"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eat low-carb vegetables (broccoli, spinach, cauliflower)"
+                android:textColor="#1C67B1"
+                android:paddingBottom="5dp"/>
+
+            <CheckBox
+                android:id="@+id/checkProteins"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Include high-quality proteins (eggs, chicken, salmon)"
+                android:textColor="#1C67B1"
+                android:paddingBottom="5dp"/>
+
+            <CheckBox
+                android:id="@+id/checkDairy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Consume moderate dairy (cheese, full-fat yogurt)"
+                android:textColor="#1C67B1"
+                android:paddingBottom="5dp"/>
+
+            <CheckBox
+                android:id="@+id/checkNuts"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Eat nuts and seeds (almonds, walnuts, chia seeds)"
+                android:textColor="#1C67B1"
+                android:paddingBottom="5dp"/>
+
+            <CheckBox
+                android:id="@+id/checkHydration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Stay hydrated (drink enough water)"
+                android:textColor="#1C67B1"
+                android:paddingBottom="10dp"/>
+
+            <Button
+                android:id="@+id/resetButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Reset Checklist"
+                android:backgroundTint="#00CFFF"
+            android:textColor="#FFFFFF"
+            android:padding="10dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:elevation="6dp"
+            android:textStyle="bold"/>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

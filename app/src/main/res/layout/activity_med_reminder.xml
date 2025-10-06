@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg2"
+    tools:context=".Med_Reminder">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/medReminderHeading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="80dp"
+                android:fontFamily="@font/baloo"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="Medication Reminder"
+                android:textColor="#1C67B1"
+                android:textSize="28sp" />
+
+            <TextView
+                android:id="@+id/medIntervalLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/baloo"
+                android:layout_marginTop="32dp"
+                android:padding="8dp"
+                android:text="Set Medication Reminder Interval (Minutes):"
+                android:textColor="#1C67B1"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/medIntervalInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/baloo"
+                android:hint="e.g. 4"
+                android:inputType="number"
+                android:padding="16dp"
+                android:textColor="#1C67B1"
+                android:textColorHint="#1C67B1"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/medNameLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:padding="8dp"
+                android:fontFamily="@font/baloo"
+                android:text="Medication Name:"
+                android:textColor="#1C67B1"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/medNameInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:hint="e.g. Panadol"
+                android:fontFamily="@font/baloo"
+                android:inputType="text"
+                android:padding="16dp"
+                android:textColor="#1C67B1"
+                android:textColorHint="#1C67B1"
+                android:textSize="18sp" />
+
+            <Switch
+                android:id="@+id/medSwitch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:padding="8dp"
+                android:fontFamily="@font/baloo"
+                android:text="Enable Medication Reminders"
+                android:textColor="#1C67B1"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/saveMedRemindersBtn"
+                android:layout_width="191dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#00CFFF"
+                android:elevation="6dp"
+                android:padding="16dp"
+                android:text="Save Reminder"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:layout_marginTop="50dp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/resetMedRemindersBtn"
+                android:layout_width="167dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#00CFFF"
+                android:elevation="6dp"
+                android:padding="16dp"
+                android:text="Reset"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:layout_marginTop="50dp"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+    </FrameLayout>
+
+</ScrollView>

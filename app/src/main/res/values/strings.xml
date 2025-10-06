@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">FitBase</string>
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+
+    <!--here the List values are defined for the spinners to use and to display in the dropdown box -->
+
+    <string-array name="gain_rate_array">
+        <item>Slow (0.25 kg/week)</item>
+        <item>Moderate (0.5 kg/week)</item>
+        <item>Fast (1 kg/week)</item>
+    </string-array>
+
+    <string-array name="activity_level_array">
+        <item>Sedentary (Little to no exercise)</item>
+        <item>Lightly Active (1-3 days/week)</item>
+        <item>Moderately Active (3-5 days/week)</item>
+        <item>Very Active (6-7 days/week)</item>
+        <item>Super Active (Athlete level)</item>
+    </string-array>
+
+</resources>

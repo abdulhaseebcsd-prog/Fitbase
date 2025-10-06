@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@drawable/bg2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Water_Reminder">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="733dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/waterReminderHeading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/baloo"
+                android:gravity="center"
+                android:padding="12dp"
+                android:text="Water Intake Reminder"
+                android:textColor="#1C67B1"
+                android:textSize="28sp" />
+
+            <TextView
+                android:id="@+id/waterIntervalLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="77dp"
+                android:layout_marginTop="32dp"
+                android:padding="8dp"
+                android:text="Set Reminder Interval (Minutes):"
+                android:textColor="#1C67B1"
+                android:fontFamily="@font/baloo"
+                android:textSize="20sp" />
+
+            <EditText
+                android:id="@+id/waterIntervalInput"
+                android:layout_width="match_parent"
+                android:layout_height="89dp"
+                android:layout_marginTop="16dp"
+                android:hint="e.g. 2"
+                android:inputType="number"
+                android:padding="16dp"
+                android:textColor="#1C67B1"
+                android:fontFamily="@font/baloo"
+                android:textColorHint="#1C67B1"
+                android:textSize="18sp" />
+
+            <Switch
+                android:id="@+id/waterSwitch"
+                android:layout_width="match_parent"
+                android:layout_height="93dp"
+                android:layout_marginTop="32dp"
+                android:padding="8dp"
+                android:text="Enable Water Reminders"
+                android:textColor="#1C67B1"
+                android:fontFamily="@font/baloo"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/saveWaterRemindersBtn"
+                android:layout_width="230dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:backgroundTint="#00CFFF"
+                android:elevation="6dp"
+                android:padding="16dp"
+                android:text="Save Reminder"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/resetWaterRemindersBtn"
+                android:layout_width="235dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:backgroundTint="#00CFFF"
+                android:elevation="6dp"
+                android:padding="16dp"
+                android:text="Reset"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+    </FrameLayout>
+</ScrollView>
+
